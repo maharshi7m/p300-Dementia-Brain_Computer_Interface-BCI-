@@ -70,7 +70,7 @@ Full-resolution figures for all subjects/runs are in [`results/`](results).
 
 ## Engineering challenges & approach
 
-Getting accurate, low-jitter stimulus-EEG synchronization turned out to be the hardest part of this project:
+Getting accurate, low-jitter stimulus EEG synchronization turned out to be the hardest part of this project:
 
 - **OpenViBE** (initial approach): built-in P300-speller paradigm showed large timestamp drift (3-digit ms range) and an unexpected negative peak polarity — not usable for reliable ERP extraction.
 - **LSL streaming**: more control over acquisition, but Bluetooth introduced its own timestamp synchronization delay and noise.
