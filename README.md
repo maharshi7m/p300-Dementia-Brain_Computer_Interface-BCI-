@@ -79,7 +79,7 @@ Getting accurate, low-jitter stimulus EEG synchronization turned out to be the h
 ## Future work
 
 - Apply ICA for artifact removal and PCA for dimensionality reduction
-- Move from offline ERP averaging to real-time single-trial classification (true reactive BCI)
+- Move from offline ERP averaging to real time single-trial classification (true reactive BCI)
 - Improve synchronization further with a dedicated timestamp-correction algorithm
 - Explore deep learning-based classifiers for single-trial P300 detection
 
